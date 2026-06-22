@@ -1,0 +1,77 @@
+.addfund {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgb(1, 1, 64);
+    color: white;
+    height: 300px;
+    width: 300px;
+    padding: 20px 30px;
+    border: 10px solid #D4AF37;
+    border-radius: 60px;
+    text-align: center;
+    font-size: 40px;
+}
+
+
+/* Decorated Input */
+.popup-box input {
+  width: 90%;
+  padding: 14px;
+  margin: 20px 0;
+  border-radius: 12px;
+  border: 2px solid #d4af37;
+  background: #1a2332;
+  color: white;
+  font-size: 18px;
+  outline: none;
+  transition: 0.3s;
+}
+.popup-box input:focus {
+  border-color: #4ade80; /* green glow on click */
+  box-shadow: 0 0 12px rgba(74, 222, 128, 0.5);
+}
+.popup-box input::placeholder {
+  color: #888;
+}
+
+/* Decorated Buttons */
+.popup-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.popup-buttons button {
+  flex: 1;
+  padding: 12px 0;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+/* Add button - green */
+.popup-buttons button:first-child { 
+  background: linear-gradient(135deg, #22c55e, #16a34a); 
+  color: white;
+}
+.popup-buttons button:first-child:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(34, 197, 94, 0.4);
+}
+
+/* Cancel button - gold outline */
+.cancel-btn { 
+  background: transparent;
+  color: #d4af37;
+  border: 2px solid #d4af37;
+}
+.cancel-btn:hover {
+  background: #d4af37;
+  color: #0f1a2a;
+}
